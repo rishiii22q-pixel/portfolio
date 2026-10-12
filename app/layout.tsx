@@ -16,28 +16,36 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rishikeshwaran B R - Full Stack Developer & AI/IoT Engineer",
+  title: {
+    default: "Rishi | Portfolio",
+    template: "%s | Rishi Portfolio",
+  },
   description:
-    "Portfolio showcasing AI-powered drone systems, IoT solutions, and full-stack development projects. Specialized in machine learning, embedded systems, and innovative technology solutions.",
+    "Portfolio of Rishikeshwaran B R — Data Analyst, Data Scientist, ML & AI Engineer specializing in computer vision, real-time analytics, and autonomous systems.",
   keywords: [
-    "portfolio",
-    "developer",
-    "full-stack",
-    "IoT",
-    "drone development",
-    "machine learning",
-    "JavaScript",
-    "Java",
+    "Rishikeshwaran B R",
+    "Data Analyst",
+    "Data Scientist",
+    "Machine Learning Engineer",
+    "AI Engineer",
+    "Computer Vision",
+    "YOLO11",
     "Python",
+    "SQL",
+    "Pandas",
+    "IoT",
   ],
   authors: [{ name: "Rishikeshwaran B R" }],
+  icons: {
+    icon: "/icon.svg",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://yourportfolio.com",
-    title: "Developer Portfolio",
-    description: "Full-Stack Developer Portfolio",
-    siteName: "Portfolio",
+    url: "https://rishikeshwaran.dev",
+    title: "Rishi | Portfolio",
+    description: "Data Analyst · Data Scientist · ML & AI Engineer Portfolio",
+    siteName: "Rishi Portfolio",
   },
 };
 
